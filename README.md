@@ -6,9 +6,9 @@ Data analytics · Applied machine learning · Product engineering
 
 | Repositories | Contributions in the last year |
 | :--- | :--- |
-| **17** (public + private) | **160** (public + private) |
+| **21** (public + private) | **226** (public + private) |
 
-<sub>Snapshot: 23 October 2026.</sub>
+<sub>Snapshot: 7 December 2026.</sub>
 
 ## About
 
