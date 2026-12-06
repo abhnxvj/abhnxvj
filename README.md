@@ -4,9 +4,9 @@ Data analytics · Applied machine learning · Product engineering
 
 ## At a glance
 
-| Repositories | Contributions in the last year |
-| :--- | :--- |
-| **21** (public + private) | **226** (public + private) |
+| Repositories | Contributions (last year) | Commits (last year) | Pull requests merged |
+| :--- | :--- | :--- | :--- |
+| **21** (public + private) | **226** | **73** | **5**, incl. 2 upstream in open-source finance libraries |
 
 <sub>Snapshot: 7 December 2026.</sub>
 
@@ -66,6 +66,15 @@ JoSAA 2025 final-round closing ranks for every IIT, NIT, IIIT and GFTI, filterab
 [Repo](https://github.com/abhnxvj/data-warehouse)
 
 Bronze, silver and gold layers over ERP and CRM sources. ETL and cleaning in T-SQL, star schema on top for sales, customer and product analysis.
+
+---
+
+## Open source
+
+Merged fixes in two Python quant-finance libraries (backtesting and performance analytics):
+
+- **[pmorissette/bt#703](https://github.com/pmorissette/bt/pull/703)**: PTE rebalance checks now ignore inactive securities.
+- **[pmorissette/ffn#470](https://github.com/pmorissette/ffn/pull/470)**: Pain and Ulcer performance ratios now handle an integer risk-free rate correctly.
 
 ---
 
