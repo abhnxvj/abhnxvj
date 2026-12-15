@@ -6,7 +6,7 @@ Data analytics · Applied machine learning · Product engineering
 
 | Repositories | Contributions (last year) | Commits (last year) | Pull requests merged |
 | :--- | :--- | :--- | :--- |
-| **21** (public + private) | **226** | **73** | **5**, incl. 2 upstream in open-source finance libraries |
+| **21** (public + private) | **290** | **73** | **5**, incl. 2 upstream in open-source finance libraries |
 
 <sub>Snapshot: 7 December 2026.</sub>
 
