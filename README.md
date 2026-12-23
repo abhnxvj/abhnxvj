@@ -1,20 +1,20 @@
 # Abhinav Jain
 
-Data analytics · Applied machine learning · Product engineering
+Forward deployed engineering · Data analytics · Applied machine learning
 
 ## At a glance
 
 | Repositories | Contributions (last year) | Commits (last year) | Pull requests merged |
 | :--- | :--- | :--- | :--- |
-| **21** (public + private) | **290** | **73** | **5**, incl. 2 upstream in open-source finance libraries |
+| **22** (public + private) | **310+** | **230+** | **8** in open-source projects |
 
-<sub>Snapshot: 7 December 2026.</sub>
+<sub>Snapshot: 23 December 2026. Repositories exclude forks.</sub>
 
 ## About
 
-Electrical Engineering at NSUT, graduating 2027. I build analytics and data tools, mostly SQL-first. The ones I like are the ones that answer *why* a number moved instead of just plotting that it did.
+Electrical Engineering at NSUT, graduating 2027. I like starting from a problem someone actually has, then building and deploying the tool that fixes it: the data pipeline, the model or LLM step, and the web app on top. Mostly SQL-first, and mostly about *why* a number moved instead of just plotting that it did.
 
-NISM Research Analyst certified, which is where most of the finance-flavoured projects come from. Currently looking at analytics, data and product roles.
+NISM Research Analyst certified, which is where most of the finance-flavoured projects come from. Currently looking at Forward Deployed Engineer, data and product roles.
 
 ### Skills
 
