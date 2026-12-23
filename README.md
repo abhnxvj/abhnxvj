@@ -94,14 +94,17 @@ Merged fixes in **[yfinance](https://github.com/ranaroussi/yfinance)**, the Pyth
 ---
 
 <details>
-<summary><strong>Leadership & collaboration</strong></summary>
+<summary><strong>Leadership</strong></summary>
 
-Vice President at the Finance & Economics Society, NSUT. Ran finance sessions for 400+ students and headed Maudrik at Consilium'25, which grew participation 350% over the previous edition.
+**Vice President, Finance & Economics Society, NSUT** | June 2024 - Present
 
-Team collaboration · Problem solving · Strategic thinking · Business acumen · Presentation and communication skills
+- Headed Consilium'26 with departments, college admin and batches; drew ~10,000 participants.
+- Led Maudrik at Consilium'25 as Event Head; grew participation by 350% through planning and outreach.
+- Founded and led Fincore, a student equity research collective studying questions mainstream reports miss.
+- Delivered finance sessions to 400+ students as lead of the SIG team.
 
 </details>
 
 ### Connect
 
-LinkedIn: abhinavjain0413 · Email: abhinavjain0413@gmail.com
+[LinkedIn](https://www.linkedin.com/in/abhinavjain0413/) · [Email](mailto:abhinavjain0413@gmail.com)
