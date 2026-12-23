@@ -31,6 +31,24 @@ NISM Research Analyst certified, which is where most of the finance-flavoured pr
 
 ## Featured projects
 
+### Smart Alerts
+
+[Repo](https://github.com/abhnxvj/smart_alerts)
+
+Emails you when news actually changes something about the stocks you hold. It reads company and macro headlines for a portfolio, drops the noise, and ranks what is left by how much of the portfolio is exposed.
+
+It also remembers stories. Once you have been told about a stake buy, the "what we know so far" articles stay quiet, but a raised offer price alerts you again. Results and inflation numbers are shown next to the expected, previous and year-ago figures, and only if the number is really written in a headline.
+
+Python and SQLite, with a GitHub Actions workflow to run it on a schedule. gpt-4o-mini screens every headline and gpt-4o only sees the few that survive.
+
+### IPO Listing Gain Predictor
+
+[Repo](https://github.com/abhnxvj/ipo-listing-gain-predictor) · [Live](https://lspredict.onrender.com/)
+
+Predicts listing-day gain % for Indian mainboard IPOs using only pre-listing signals: grey market premium, subscription numbers, and where the Nifty was sitting.
+
+The honest part is the point of the project. A normal random train/test split scored R² 0.55 and that number was a lie, because the IPO market cooled sharply after 2024. Walk-forward testing (train on the past, predict forward, retrain as new IPOs arrive) brought it down to about 0.50, which is the number I actually trust. Raw GMP on its own scores R² 0.00 despite correlating at 0.52, so it has the direction right and the scale wrong. Fixing the scale is the model's whole job.
+
 ### Causa: Automated KPI Diagnostic System
 
 [Repo](https://github.com/abhnxvj/automated_kpi_diagnostic_system_fastapi_sql_python)
@@ -40,14 +58,6 @@ Upload a sales CSV and it investigates why revenue moved, rather than charting t
 The decomposition is exact arithmetic, not a comparison of percentages, which is what lets the report say "orders explain 71% of the drop" and actually mean it. Every number in the final summary carries the SQL query behind it, with a run button.
 
 FastAPI and PostgreSQL. The LLM only maps messy column names and writes the narrative from evidence that was already computed in SQL.
-
-### IPO Listing Gain Predictor
-
-[Repo](https://github.com/abhnxvj/ipo-listing-gain-predictor) · [Live](https://lspredict.onrender.com/)
-
-Predicts listing-day gain % for Indian mainboard IPOs using only pre-listing signals: grey market premium, subscription numbers, and where the Nifty was sitting.
-
-The honest part is the point of the project. A normal random train/test split scored R² 0.55 and that number was a lie, because the IPO market cooled sharply after 2024. Walk-forward testing (train on the past, predict forward, retrain as new IPOs arrive) brought it down to about 0.50, which is the number I actually trust. Raw GMP on its own scores R² 0.00 despite correlating at 0.52, so it has the direction right and the scale wrong. Fixing the scale is the model's whole job.
 
 ### BrickOne
 
