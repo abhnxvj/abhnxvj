@@ -24,6 +24,7 @@ NISM Research Analyst certified, which is where most of the finance-flavoured pr
 | :--- | :--- |
 | **Programming & data** | SQL (SQL Server, PostgreSQL) · Python (pandas, NumPy, scikit-learn) · PySpark · C++ · Data Structures & Algorithms |
 | **Analysis & statistics** | Data analysis · Statistics · Hypothesis testing · A/B testing · Machine learning (regression, ensembles, walk-forward validation) |
+| **AI & LLMs** | Deep Learning · RAG · LangChain |
 | **Building & shipping** | FastAPI · SQLAlchemy · Chart.js · Supabase · Vercel and Render deployments |
 | **Tools** | Power BI · Advanced Excel · Jira (Agile/Scrum) · Notion · PowerPoint for stakeholder decks · AI productivity tooling |
 
