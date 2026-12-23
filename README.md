@@ -12,7 +12,7 @@ Forward deployed engineering · Data analytics · Applied machine learning
 
 ## About
 
-Electrical Engineering at NSUT, graduating 2027. I like starting from a problem someone actually has, then building and deploying the tool that fixes it: the data pipeline, the model or LLM step, and the web app on top. Mostly SQL-first, and mostly about *why* a number moved instead of just plotting that it did.
+B.Tech student at NSUT, graduating 2027. I like starting from a problem someone actually has, then building and deploying the tool that fixes it: the data pipeline, the model or LLM step, and the web app on top. Mostly SQL-first, and mostly about *why* a number moved instead of just plotting that it did.
 
 NISM Research Analyst certified, which is where most of the finance-flavoured projects come from. Currently looking at Forward Deployed Engineer, data and product roles.
 
