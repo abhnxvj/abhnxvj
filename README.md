@@ -4,7 +4,7 @@ Forward deployed engineering · Data analytics · Applied machine learning
 
 ## At a glance
 
-| Repositories | Contributions (last year) | Commits (last year) | Pull requests merged |
+| Repositories | Contributions | Commits (last year) | Pull requests merged |
 | :--- | :--- | :--- | :--- |
 | **22** (public + private) | **310+** | **230+** | **8** in open-source projects |
 
