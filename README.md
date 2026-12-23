@@ -1,6 +1,7 @@
 # Abhinav Jain
 
-Forward deployed engineering · Data analytics · Applied machine learning
+Forward deployed engineering
+Portfolio: abhinavworks.in
 
 ## At a glance
 
