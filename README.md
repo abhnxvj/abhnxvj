@@ -1,7 +1,8 @@
 # Abhinav Jain
 
-Forward deployed engineering
-Portfolio: abhinavworks.in
+Forward Deployed Engineering
+
+[View my portfolio](https://www.abhinavworks.in/work)
 
 ## At a glance
 
