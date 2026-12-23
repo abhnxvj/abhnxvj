@@ -18,13 +18,13 @@ NISM Research Analyst certified, which is where most of the finance-flavoured pr
 
 ### Skills
 
-<img src="./assets/tech-stack-sql.svg" alt="Tech stack: SQL, SQL Server, PostgreSQL, Python, pandas, scikit-learn, PySpark, C++, FastAPI, SQLAlchemy, Chart.js, Supabase, Deep Learning, RAG, and LangChain" width="100%" />
+<img src="./assets/tech-stack-sql.svg" alt="Tech stack: SQL, SQL Server, PostgreSQL, Python, pandas, scikit-learn, PySpark, C++, FastAPI, SQLAlchemy, Chart.js, Supabase, AI Fundamentals, Machine Learning, Deep Learning, RAG, LangChain, and AI Evaluation" width="100%" />
 
 | Focus | Stack and methods |
 | :--- | :--- |
 | **Programming & data** | SQL (SQL Server, PostgreSQL) · Python (pandas, NumPy, scikit-learn) · PySpark · C++ · Data Structures & Algorithms |
-| **Analysis & statistics** | Data analysis · Statistics · Hypothesis testing · A/B testing · Machine learning (regression, ensembles, walk-forward validation) |
-| **AI & LLMs** | Deep Learning · RAG · LangChain |
+| **Analysis & statistics** | Data analysis · Statistics · Hypothesis testing · A/B testing |
+| **AI & LLMs** | AI Fundamentals · Machine learning (regression, ensembles, walk-forward validation) · Deep Learning · RAG · LangChain · AI Evaluation |
 | **Building & shipping** | FastAPI · SQLAlchemy · Chart.js · Supabase · Vercel and Render deployments |
 | **Tools** | Power BI · Advanced Excel · Jira (Agile/Scrum) · Notion · PowerPoint for stakeholder decks · AI productivity tooling |
 
