@@ -2,7 +2,7 @@
 
 Forward Deployed Engineering
 
-[View my portfolio](https://www.abhinavworks.in/work)
+[View my portfolio](https://www.abhinavworks.in)
 
 ## At a glance
 
