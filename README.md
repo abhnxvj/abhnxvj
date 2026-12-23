@@ -33,58 +33,63 @@ NISM Research Analyst certified, which is where most of the finance-flavoured pr
 
 ### Smart Alerts
 
-[Repo](https://github.com/abhnxvj/smart_alerts)
+**Python, LLM API, SQLite, GitHub Actions** | [GitHub](https://github.com/abhnxvj/smart_alerts) | [Deck](https://drive.google.com/drive/folders/1-JpZJg7FAUb_VuDH4hFhx0T9UvFGPJTD)
 
-Emails you when news actually changes something about the stocks you hold. It reads company and macro headlines for a portfolio, drops the noise, and ranks what is left by how much of the portfolio is exposed.
-
-It also remembers stories. Once you have been told about a stake buy, the "what we know so far" articles stay quiet, but a raised offer price alerts you again. Results and inflation numbers are shown next to the expected, previous and year-ago figures, and only if the number is really written in a headline.
-
-Python and SQLite, with a GitHub Actions workflow to run it on a schedule. gpt-4o-mini screens every headline and gpt-4o only sees the few that survive.
+- **Problem:** Retail investors busy with their careers can't read hundreds of headlines a day.
+- Built a system that reads news hourly for 30 stocks and emails key stories, ranked by holding size.
+- AI rates each headline and tracks a story as a series of events, so it judges impact better and skips repeats.
+- **Result:** In the first live run, 770 headlines became 13 alerts, cutting the noise by about 98%.
 
 ### IPO Listing Gain Predictor
 
-[Repo](https://github.com/abhnxvj/ipo-listing-gain-predictor) · [Live](https://lspredict.onrender.com/)
+**Python, Pandas, Scikit-learn, FastAPI** | [GitHub](https://github.com/abhnxvj/ipo-listing-gain-predictor) | [Web App](https://lspredict.onrender.com/)
 
-Predicts listing-day gain % for Indian mainboard IPOs using only pre-listing signals: grey market premium, subscription numbers, and where the Nifty was sitting.
+- **Problem:** Retail investors apply to IPOs on hype and lean only on GMP, which is easy to manipulate.
+- Built a model on 310+ Indian IPOs that predicts listing-day gain from subscription, GMP and Nifty data.
+- Used walk-forward validation, testing only on IPOs the model had never seen, just like in real life.
+- **Result:** MAE of 11 pp and R² of 0.50; showed gains follow demand, not company fundamentals.
 
-The honest part is the point of the project. A normal random train/test split scored R² 0.55 and that number was a lie, because the IPO market cooled sharply after 2024. Walk-forward testing (train on the past, predict forward, retrain as new IPOs arrive) brought it down to about 0.50, which is the number I actually trust. Raw GMP on its own scores R² 0.00 despite correlating at 0.52, so it has the direction right and the scale wrong. Fixing the scale is the model's whole job.
+### Automated KPI Diagnostic System
 
-### Causa: Automated KPI Diagnostic System
+**SQL, Python, Statistics, LLM API** | [GitHub](https://github.com/abhnxvj/automated_kpi_diagnostic_system_fastapi_sql_python) | [Web App](https://causa-insights.onrender.com)
 
-[Repo](https://github.com/abhnxvj/automated_kpi_diagnostic_system_fastapi_sql_python)
-
-Upload a sales CSV and it investigates why revenue moved, rather than charting that it did. Change detection runs a Welch z-test across daily values instead of a fixed percentage threshold, so a 12% swing on 30 orders is treated as noise while the same swing on 30,000 orders gets flagged.
-
-The decomposition is exact arithmetic, not a comparison of percentages, which is what lets the report say "orders explain 71% of the drop" and actually mean it. Every number in the final summary carries the SQL query behind it, with a run button.
-
-FastAPI and PostgreSQL. The LLM only maps messy column names and writes the narrative from evidence that was already computed in SQL.
+- **Problem:** When revenue or orders drop, teams spend hours slicing dashboards to find out why.
+- Built a tool that tracks 8+ business metrics, flags only real changes and runs root cause analysis on them.
+- All numbers come from SQL and AI only writes the summary: less hallucination, 99.9% lower AI cost.
+- **Result:** On 40 test cases it found the right root cause 87.5% of the time, with zero false alarms.
 
 ### BrickOne
 
-[Repo](https://github.com/abhnxvj/brickone-platform) · [Live](https://brick-sigma.vercel.app)
+**JavaScript, Chart.js, Supabase, Vercel** | [GitHub](https://github.com/abhnxvj/brickone-platform) | [Web App](https://brick-sigma.vercel.app)
 
-Home loan EMI, affordability, buy-vs-rent and investment analysis in one dashboard. Built for Indian buyers who get quoted an EMI by a bank and have no way to tell whether they can actually carry it.
+- **Problem:** Home buyers get quoted an EMI by a bank and can't tell whether they can actually carry it.
+- Built four tools in one dashboard: loan EMI, affordability, buy vs rent and investment analysis.
+- Added an EMI stress ratio that flags when the EMI takes too large a share of income.
 
 ### OneSeat
 
-[Repo](https://github.com/abhnxvj/oneseat) · [Live](https://oneseat.vercel.app)
+**HTML, JavaScript** | [GitHub](https://github.com/abhnxvj/oneseat) | [Web App](https://oneseat.vercel.app)
 
-JoSAA 2025 final-round closing ranks for every IIT, NIT, IIIT and GFTI, filterable by category, branch, and home-state quota. I built it because the official counselling PDFs are close to unusable when you are actually trying to fill choices.
+- **Problem:** The official JoSAA counselling PDFs are close to unusable when you are filling choices.
+- Built a search tool for 2025 final-round closing ranks across every IIT, NIT, IIIT and GFTI.
+- Filters by category, branch, institute type and home state.
 
 ### SQL Server Data Warehouse
 
-[Repo](https://github.com/abhnxvj/data-warehouse)
+**T-SQL, SQL Server, Star Schema** | [GitHub](https://github.com/abhnxvj/data-warehouse)
 
-Bronze, silver and gold layers over ERP and CRM sources. ETL and cleaning in T-SQL, star schema on top for sales, customer and product analysis.
+- **Problem:** Sales, customer and product data sits in separate ERP and CRM files that don't line up.
+- Built bronze, silver and gold layers, with loading and cleaning done in T-SQL stored procedures.
+- Modelled the gold layer as a star schema for sales, customer and product analysis.
 
 ---
 
 ## Open source
 
-Merged fixes in two Python quant-finance libraries (backtesting and performance analytics):
+Merged fixes in **[yfinance](https://github.com/ranaroussi/yfinance)**, the Python library for Yahoo Finance market data:
 
-- **[pmorissette/bt#703](https://github.com/pmorissette/bt/pull/703)**: PTE rebalance checks now ignore inactive securities.
-- **[pmorissette/ffn#470](https://github.com/pmorissette/ffn/pull/470)**: Pain and Ulcer performance ratios now handle an integer risk-free rate correctly.
+- **[ranaroussi/yfinance#3086](https://github.com/ranaroussi/yfinance/pull/3086)**: Yahoo changed its data codes, and Total Revenue, EPS and average shares went missing from income statements for every ticker. Mapped the new codes and brought the rows back with no extra requests.
+- **[ranaroussi/yfinance#3102](https://github.com/ranaroussi/yfinance/pull/3102)**: Follow-up that restored the missing Dividend Per Share row the same way.
 
 ---
 
