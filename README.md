@@ -48,6 +48,7 @@ NISM Research Analyst certified, which is where most of the finance-flavoured pr
 **Python, Pandas, Scikit-learn, FastAPI** | [GitHub](https://github.com/abhnxvj/ipo-listing-gain-predictor) | [Web App](https://lspredict.onrender.com/)
 
 - **Problem:** Retail investors apply to IPOs on hype and lean only on GMP, which is easy to manipulate.
+- Collected the data from multiple sites, using web scraping for the IPO, subscription and GMP data.
 - Built a model on 310+ Indian IPOs that predicts listing-day gain from subscription, GMP and Nifty data.
 - Used walk-forward validation, testing only on IPOs the model had never seen, just like in real life.
 - **Result:** MAE of 11 pp and R² of 0.50; showed gains follow demand, not company fundamentals.
