@@ -62,9 +62,9 @@ NISM Research Analyst certified, which is where most of the finance-flavoured pr
 - All numbers come from SQL and AI only writes the summary: less hallucination, 99.9% lower AI cost.
 - **Result:** On 40 test cases it found the right root cause 87.5% of the time, with zero false alarms.
 
-### BrickOne
+### Propfolio
 
-**JavaScript, Chart.js, Supabase, Vercel** | [GitHub](https://github.com/abhnxvj/brickone-platform) | [Web App](https://brick-sigma.vercel.app)
+**JavaScript, Chart.js, Supabase, Vercel** | [GitHub](https://github.com/abhnxvj/propfolio) | [Web App](https://brick-sigma.vercel.app)
 
 - **Problem:** Home buyers get quoted an EMI by a bank and can't tell whether they can actually carry it.
 - Built four tools in one dashboard: loan EMI, affordability, buy vs rent and investment analysis.

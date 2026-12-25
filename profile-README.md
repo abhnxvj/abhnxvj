@@ -26,9 +26,9 @@ Predicts listing-day gain % for Indian mainboard IPOs using only pre-listing sig
 
 The honest part is the point of the project. A normal random train/test split scored R² 0.55 and that number was a lie, because the IPO market cooled sharply after 2024. Walk-forward testing (train on the past, predict forward, retrain as new IPOs arrive) brought it down to about 0.50, which is the number I actually trust. Raw GMP on its own scores R² 0.00 despite correlating at 0.52, so it has the direction right and the scale wrong. Fixing the scale is the model's whole job.
 
-### BrickOne
+### Propfolio
 
-[Repo](https://github.com/abhnxvj/brickone-platform) · [Live](https://brick-sigma.vercel.app)
+[Repo](https://github.com/abhnxvj/propfolio) · [Live](https://brick-sigma.vercel.app)
 
 Home loan EMI, affordability, buy-vs-rent and investment analysis in one dashboard. Built for Indian buyers who get quoted an EMI by a bank and have no way to tell whether they can actually carry it.
 
